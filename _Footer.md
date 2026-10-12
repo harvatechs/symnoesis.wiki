@@ -1,5 +1,3 @@
----
-
 <div align="center">
 
 **Symnoesis (SYMN-01)** · *Human–Machine Symbiosis Measurement & Governance*  
